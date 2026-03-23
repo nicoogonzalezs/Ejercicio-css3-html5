@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Contactenos</title>
+</head>
+<body>
+    <header>
+        <img src="imagenes/logo.jpg" alt="No encontrada">
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="html5.html">HTML5</a></li>
+            <li><a href="css3.html">CSS3</a></li>
+            <li><a href="js.html">JS</a></li>
+            <li><a href="contactenos.html">CONTACTENOS</a></li>
+        </ul>
+    <main>
+        <article>
+            <h1>Contactenos</h1>
+
+            <form action="" method="POST">
+                <input type="text" class="controles" id="txtnom" placeholder="Digite su Nombre" maxlength="50" required>
+                <br/>
+                <input type="number" class="controles" id="txttel" placeholder="Digite su Edad" maxlength="9" required>
+                <br/>
+
+                <fieldset class="campoRadio">
+                    <legend>Sexo</legend>
+                    <input type="radio" id="op1" name="opsex" value="1" checked>
+                    <label for="op1">Masculino</label>
+                    <input type="radio" id="op2" name="opsex" value="2">
+                    <label for="op2">Femenino</label>
+                    <input type="radio" id="op3" name="opsex" value="3">
+                    <label for="op3">Otro</label>
+                </fieldset>
+
+                <select class="controles" id="cbotip">
+                    <option value="">Seleccione una opción</option>
+                    <option value="1">Reclamo</option>
+                    <option value="2">Sugerencia</option>
+                    <option value="3">Otro</option>
+
+                </br>
+                </select>
+
+                <textarea class="controles" id="txtcom" placeholder="Digite su Comentario" maxlength="500" required></textarea>
+                <br/>
+                <center>
+                    <input class="button" type="submit" value="Enviar">
+                    <input class="button" type="reset" value="Restablecer">
+                </center>
+            </form> 
+        </main>
+</body>
+    
